@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arkham Hassan | AI Automation, Development and Digital Marketing</title>
+<meta name="description" content="Arkham Hassan: computer science graduate with 2 years of experience in AI automation, full-stack development, SEO, AEO and GEO.">
+<meta property="og:title" content="Arkham Hassan | AI Automation, Development and Digital Marketing">
+<meta property="og:description" content="I build lead systems, WhatsApp and Meta integrations, n8n workflows and dashboards, and grow brands through SEO, AEO, GEO and social media.">
+<meta name="theme-color" content="#080c18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080c18;--panel:rgba(15,23,42,.78);--line:rgba(125,160,220,.2);--ink:#e6edf7;--muted:#93a4bd;--cy:#38d6f5;--vi:#a78bfa;--gr:#4ade80;--am:#fbbf24;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--sans:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--sans);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60rem 40rem at 85% -10%,rgba(167,139,250,.22),transparent 60%),radial-gradient(50rem 36rem at -10% 30%,rgba(56,214,245,.16),transparent 60%),linear-gradient(rgba(125,160,220,.06) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(125,160,220,.06) 1px,transparent 1px) 0 0/44px 44px}
+#bg{position:fixed;inset:0;z-index:-2;opacity:.34}
+h1,h2,h3{margin:0;line-height:1.12}
+a{color:var(--cy)}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(8,12,24,.7);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font:700 1rem var(--mono);color:var(--ink);text-decoration:none}
+.logo b{color:var(--gr)}
+nav a{margin-left:1.5rem;color:var(--muted);text-decoration:none;font:500 .85rem var(--mono)}
+nav a:hover{color:var(--cy)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center;padding:5rem 0 3rem}
+.hi{font:500 1rem var(--mono);color:var(--gr);margin-bottom:1rem}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);font-weight:800;letter-spacing:-.035em;background:linear-gradient(100deg,#fff 20%,var(--cy) 60%,var(--vi));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:500 1.25rem var(--mono);margin:1.2rem 0 1.4rem;min-height:2em;color:var(--vi)}
+.role::after{content:"";display:inline-block;width:10px;height:1.2em;background:var(--cy);margin-left:4px;vertical-align:-.2em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:32rem;margin:0 0 2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:8px;font:500 .9rem var(--mono);text-decoration:none;border:1px solid var(--cy);color:var(--cy);transition:.2s}
+.btn.main{background:var(--cy);color:#04111c;font-weight:700;box-shadow:0 0 28px rgba(56,214,245,.35)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 28px rgba(56,214,245,.35)}
+.win{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;backdrop-filter:blur(6px);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.bar{display:flex;align-items:center;gap:7px;padding:.7rem 1rem;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03);font:400 .78rem var(--mono);color:var(--muted)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.bar i:nth-child(2){background:#febc2e}
+.bar i:nth-child(3){background:#28c840;margin-right:8px}
+pre{margin:0;padding:1.2rem 1.3rem;font:400 .86rem/1.75 var(--mono);overflow-x:auto;color:var(--ink)}
+.k{color:var(--vi)}.s{color:var(--gr)}.p{color:var(--cy)}.c{color:#64748b}.n{color:var(--am)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1rem 0 3rem}
+.stats div{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:1.1rem 1.2rem}
+.stats b{display:block;font:800 1.9rem var(--sans);color:var(--cy)}
+.stats span{color:var(--muted);font-size:.88rem}
+.flow{list-style:none;margin:0 0 1rem;padding:0;display:flex}
+.flow li{position:relative;flex:1;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem}
+.flow li b{display:block;font:700 .9rem var(--mono);color:var(--ink)}
+.flow li span{color:var(--muted);font-size:.8rem}
+.flow li+li{margin-left:2.2rem}
+.flow li+li::before{content:"";position:absolute;left:-2.2rem;top:50%;width:2.2rem;height:2px;background:var(--line)}
+.flow li+li::after{content:"";position:absolute;left:-2.2rem;top:calc(50% - 4px);width:9px;height:9px;border-radius:50%;background:var(--gr);box-shadow:0 0 12px var(--gr);opacity:0;animation:run 4.8s linear infinite;animation-delay:calc(var(--i)*.6s)}
+@keyframes run{0%{transform:translateX(0);opacity:0}8%{opacity:1}22%{transform:translateX(1.9rem);opacity:1}28%,100%{transform:translateX(1.9rem);opacity:0}}
+.cap{font:400 .8rem var(--mono);color:#64748b;margin:0 0 4rem}
+section{padding:4.5rem 0 1rem}
+h2{font:800 clamp(1.9rem,4.5vw,2.8rem) var(--sans);letter-spacing:-.02em;margin-bottom:2.2rem}
+h2 em{font:500 .5em var(--mono);font-style:normal;color:var(--gr);display:block;margin-bottom:.6rem;letter-spacing:0}
+p{margin:0 0 1rem}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem}
+.about p{color:#c3cfdf}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tags span,.chips span{border:1px solid var(--line);background:rgba(56,214,245,.07);padding:.3rem .75rem;border-radius:6px;font:400 .82rem var(--mono);color:var(--ink)}
+.log{border-left:2px solid var(--line);margin-left:6px;padding-left:1.8rem}
+.job{position:relative;margin-bottom:2.2rem;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.6rem}
+.job::before{content:"";position:absolute;left:calc(-1.8rem - 7px);top:1.7rem;width:12px;height:12px;border-radius:50%;background:var(--gr);box-shadow:0 0 14px var(--gr)}
+.job h3{font-size:1.3rem}
+.job .meta{font:400 .82rem var(--mono);color:var(--cy);margin:.4rem 0 .9rem}
+.job ul{margin:0;padding-left:1.2rem;color:#c3cfdf}
+.job li{margin-bottom:.35rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.25s}
+.card:hover{border-color:var(--cy);box-shadow:0 0 34px rgba(56,214,245,.16);transform:translateY(-3px)}
+.card div.b{padding:1.2rem 1.4rem 1.4rem}
+.card h3{font-size:1.15rem;margin-bottom:.6rem}
+.card p{margin:0;color:#c3cfdf;font-size:.95rem}
+.mk{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.mk .b{padding:1.3rem 1.4rem}
+.mk h3{font-size:1.7rem;color:var(--cy)}
+.mk .full{display:block;font:400 .78rem var(--mono);color:var(--gr);margin:.2rem 0 .9rem}
+.mk ul{margin:0;padding-left:1.1rem;color:#c3cfdf;font-size:.93rem}
+.mk li{margin-bottom:.45rem}
+.social{margin-top:1.4rem}
+.social .b{padding:1.4rem 1.6rem}
+.social h3{font-size:1.3rem;margin-bottom:.7rem}
+.social p{color:#c3cfdf}
+.social p strong{color:var(--vi)}
+.ls{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.ls pre{font-size:.95rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.skills h3{font:700 .95rem var(--mono);color:var(--vi);margin-bottom:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.skills .win{padding:1.3rem}
+.contact .win{max-width:720px}
+.contact .b{padding:1.6rem}
+.contact p{color:#c3cfdf}
+.contact .btns{margin-top:1.4rem}
+footer{margin-top:5rem;padding:1.6rem 0 2.4rem;border-top:1px solid var(--line);font:400 .8rem var(--mono);color:#64748b}
+@media (max-width:860px){
+nav{display:none}
+.hero{grid-template-columns:1fr;padding-top:3rem}
+.stats{grid-template-columns:1fr 1fr}
+.flow{flex-direction:column}
+.flow li+li{margin:2rem 0 0}
+.flow li+li::before{left:50%;top:-2rem;width:2px;height:2rem}
+.flow li+li::after{display:none}
+.about,.grid,.mk,.ls,.skills{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.flow li+li::after{opacity:1;transform:translateX(.9rem)}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="top"><div class="wrap">
+<a class="logo" href="#top"><b>~/</b>arkham-hassan</a>
+<nav><a href="#about">about</a><a href="#experience">experience</a><a href="#build">automation</a><a href="#marketing">marketing</a><a href="#clients">clients</a><a href="#contact">contact</a></nav>
+</div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+<div>
+<div class="hi">&gt; hello, world. I am</div>
+<h1>Arkham Hassan</h1>
+<div class="role" id="role" aria-live="off"></div>
+<p class="lead">I build the systems that capture leads and the automations that follow up on them. Two years across AI automation, full-stack development and search and social marketing.</p>
+<div class="btns"><a class="btn main" href="#build">view_work()</a><a class="btn" href="#contact">contact_me()</a></div>
+</div>
+<div class="win">
+<div class="bar"><i></i><i></i><i></i>arkham.js</div>
+<pre><span class="k">const</span> <span class="p">arkham</span> = {
+  <span class="p">role</span>: <span class="s">"AI Automation Engineer"</span>,
+  <span class="p">degree</span>: <span class="s">"BS Computer Science"</span>,
+  <span class="p">experience</span>: <span class="n">2</span>, <span class="c">// years</span>
+  <span class="p">stack</span>: [<span class="s">"n8n"</span>, <span class="s">"Next.js"</span>,
+    <span class="s">"PostgreSQL"</span>, <span class="s">"Meta API"</span>],
+  <span class="p">marketing</span>: [<span class="s">"SEO"</span>, <span class="s">"AEO"</span>, <span class="s">"GEO"</span>],
+  <span class="p">hosting</span>: <span class="s">"Hetzner VPS"</span>,
+  <span class="p">leadsDev</span>: <span class="k">true</span>,
+  <span class="p">openToWork</span>: <span class="k">true</span>
+};</pre>
+</div>
+</div>
+
+<div class="stats">
+<div><b>2 yrs</b><span>in marketing and AI development</span></div>
+<div><b>3</b><span>Meta platforms integrated</span></div>
+<div><b>5</b><span>clients across UK, US and Pakistan</span></div>
+<div><b>3</b><span>search disciplines: SEO, AEO, GEO</span></div>
+</div>
+
+<ol class="flow" aria-label="A lead's path through a system Arkham built">
+<li style="--i:0"><b>lead.in</b><span>WhatsApp, Instagram, Facebook</span></li>
+<li style="--i:1"><b>webhook</b><span>Meta API events</span></li>
+<li style="--i:2"><b>n8n</b><span>self-hosted workflows</span></li>
+<li style="--i:3"><b>PostgreSQL</b><span>lead data stored</span></li>
+<li style="--i:4"><b>dashboard</b><span>Next.js lead management</span></li>
+</ol>
+<p class="cap">// the path a lead takes through a system I built and run on my own server</p>
+
+<section id="about">
+<h2><em>// about</em>Marketer and engineer</h2>
+<div class="about">
+<div>
+<p>I hold a Bachelor's degree in Computer Science and have spent two years at InfoTech Business Solutions working on both sides of growth: getting brands found through SEO, AEO, GEO and social content, and building the software that handles the leads they bring in.</p>
+<p>I led a development team on AI automation and integration projects, and I handle the work end to end: servers, databases, APIs, dashboards, workflows and the marketing around them.</p>
+</div>
+<div class="tags"><span>BS Computer Science</span><span>2 years experience</span><span>Dev team lead</span><span>UK, US and local clients</span><span>Full-stack</span><span>Marketing</span></div>
+</div>
+</section>
+
+<section id="experience">
+<h2><em>// git log</em>Experience</h2>
+<div class="log">
+<div class="job">
+<h3>InfoTech Business Solutions</h3>
+<div class="meta">Marketing and AI Automation, Integration and Development | 2 years</div>
+<ul>
+<li>Led the development team on AI automation, AI integration and custom software projects.</li>
+<li>Ran SEO, AEO and GEO work for client brands, including blog optimization, on-page and off-page SEO.</li>
+<li>Designed social media posts and AI-generated reels to raise brand visibility.</li>
+<li>Built lead and messaging workflows for clients in the UK, the US and Pakistan.</li>
+</ul>
+</div>
+<div class="job">
+<h3>Parawork (VWork)</h3>
+<div class="meta">Content Creation and Social Media Management | 6 months | Startup</div>
+<ul>
+<li>Created content for the brand's social channels.</li>
+<li>Managed social media accounts and engagement.</li>
+<li>Planned and scheduled posts to keep the content calendar consistent.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="build">
+<h2><em>// build</em>Automation and development</h2>
+<div class="grid">
+<div class="card"><div class="bar"><i></i><i></i><i></i>n8n-stack.yml</div><div class="b"><h3>Self-hosted automation stack</h3><p>I deployed n8n and a PostgreSQL database on a Hetzner VPS myself, then designed WhatsApp automation flows on top. Running my own stack keeps client data under our control and removes per-task platform fees.</p></div></div>
+<div class="card"><div class="bar"><i></i><i></i><i></i>dashboard.tsx</div><div class="b"><h3>Lead management dashboard</h3><p>I designed a Next.js dashboard backed by PostgreSQL on the same VPS and connected it to the n8n flows. It works as a lead management platform with modern AI features, so a team can see, sort and act on every lead from one screen.</p></div></div>
+<div class="card"><div class="bar"><i></i><i></i><i></i>meta-webhooks.js</div><div class="b"><h3>Meta platform integrations</h3><p>As a Meta developer, I integrated WhatsApp, Instagram and Facebook through APIs and webhook calls. I also set up WhatsApp Embedded Signup so clients can connect their own accounts, and all conversations arrive in a single dashboard.</p></div></div>
+<div class="card"><div class="bar"><i></i><i></i><i></i>ghl-make.json</div><div class="b"><h3>GoHighLevel and Make.com</h3><p>I built GoHighLevel workflows and used private integrations to connect them with n8n and Make.com. On Make.com, I created scenarios that fetch and send data through HTTP requests, link to GoHighLevel to bring in leads, then designed follow-up workflows for both B2B and B2C businesses.</p></div></div>
+<div class="card"><div class="bar"><i></i><i></i><i></i>firewall.sh</div><div class="b"><h3>Hosting migration and security</h3><p>I moved projects from Vercel to Hetzner, keeping German data-protection and security practices in mind. I set up the firewall and closed open ports so only the dashboard, n8n, website and database operate locally and fast.</p></div></div>
+<div class="card"><div class="bar"><i></i><i></i><i></i>team-lead.md</div><div class="b"><h3>Leading the dev team</h3><p>As team lead, I planned the work, reviewed code and made sure automation and integration projects were delivered to clients on time and working.</p></div></div>
+</div>
+</section>
+
+<section id="marketing">
+<h2><em>// growth</em>Marketing</h2>
+<div class="mk">
+<div class="card"><div class="b"><h3>SEO</h3><span class="full">Search Engine Optimization</span><ul><li>Keyword research and optimization of blog content so articles match what people search for.</li><li>On-page SEO: titles, meta descriptions, headings, internal links, image alt text and content structure.</li><li>Off-page SEO: backlink building and brand mentions that raise a site's authority.</li></ul></div></div>
+<div class="card"><div class="b"><h3>AEO</h3><span class="full">Answer Engine Optimization</span><ul><li>Writing content that answers questions directly, in short and clear passages.</li><li>Using FAQ sections and structured formatting so answers can appear as featured snippets and voice results.</li><li>Targeting question-style searches that show buying intent.</li></ul></div></div>
+<div class="card"><div class="b"><h3>GEO</h3><span class="full">Generative Engine Optimization</span><ul><li>Shaping content so AI tools such as ChatGPT, Gemini and Perplexity can understand and cite a brand.</li><li>Keeping brand details clear and consistent across the web.</li><li>Publishing helpful, authoritative content that AI-generated answers can draw on.</li></ul></div></div>
+</div>
+<div class="card social"><div class="bar"><i></i><i></i><i></i>social-media.md</div><div class="b">
+<h3>Social media and brand visibility</h3>
+<p>I designed social media posts and AI reels for <strong>Royale Stones Ireland</strong>, <strong>Pave Direct</strong> and <strong>Shuoor Perfumes</strong>, building a consistent look and giving each brand short video content that fits how people browse today.</p>
+<p>At Parawork (VWork), I spent six months on content creation, social media management and post scheduling, which taught me how to keep a channel active and on-brand week after week.</p>
+</div></div>
+</section>
+
+<section id="clients">
+<h2><em>// clients</em>Who I have worked with</h2>
+<div class="ls">
+<div class="win"><div class="bar"><i></i><i></i><i></i>~/clients/uk-us</div><pre><span class="gr s">$</span> ls
+<span class="p">InvishHair</span>
+<span class="p">Royale-Stones-UK</span>
+<span class="p">Pave-Direct</span></pre></div>
+<div class="win"><div class="bar"><i></i><i></i><i></i>~/clients/local</div><pre><span class="s">$</span> ls
+<span class="p">Skin-Smith</span>
+<span class="p">VGO-Travel-and-Tours</span></pre></div>
+</div>
+</section>
+
+<section id="skills">
+<h2><em>// stack</em>Tools and skills</h2>
+<div class="skills">
+<div class="win"><h3>automation</h3><div class="chips"><span>n8n</span><span>Make.com</span><span>GoHighLevel</span><span>Webhooks</span><span>HTTP requests</span><span>Private integrations</span><span>WhatsApp automation</span></div></div>
+<div class="win"><h3>development</h3><div class="chips"><span>Next.js</span><span>PostgreSQL</span><span>Meta APIs</span><span>WhatsApp Embedded Signup</span><span>Hetzner VPS</span><span>Firewall and port security</span><span>AI integrations</span></div></div>
+<div class="win"><h3>marketing</h3><div class="chips"><span>SEO</span><span>AEO</span><span>GEO</span><span>Blog optimization</span><span>Social media design</span><span>AI reels</span><span>Content creation</span><span>Post scheduling</span></div></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2><em>// contact</em>Let's work together</h2>
+<div class="win"><div class="bar"><i></i><i></i><i></i>contact.sh</div><div class="b">
+<p>Need a lead system, a WhatsApp automation, a dashboard or help getting found online? Send me a message and tell me what you are building.</p>
+<p><span style="font-family:var(--mono);font-size:.9rem">email: <a href="mailto:arkhamhassan367@gmail.com">arkhamhassan367@gmail.com</a><br>whatsapp: <a href="https://wa.me/923321270138">0332 1270138</a></span></p>
+<div class="btns"><a class="btn main" href="mailto:arkhamhassan367@gmail.com">send_email()</a><a class="btn" href="https://wa.me/923321270138">open_whatsapp()</a></div>
+</div></div>
+</section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Arkham Hassan | built and hosted by me</div></footer>
+
+<script>
+(function(){
+var c=document.getElementById('bg'),x=c.getContext('2d'),w,h,cols,d,ch='01{}[]<>/=;$#&*+-'.split(''),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){w=c.width=innerWidth;h=c.height=innerHeight;cols=Math.floor(w/18);d=[];for(var i=0;i<cols;i++)d.push(Math.random()*h/18)}
+function draw(){x.fillStyle='rgba(8,12,24,.12)';x.fillRect(0,0,w,h);x.font='14px JetBrains Mono, monospace';
+for(var i=0;i<cols;i++){x.fillStyle=Math.random()>.97?'#a5f3fc':'rgba(56,214,245,.6)';x.fillText(ch[Math.random()*ch.length|0],i*18,d[i]*18);if(d[i]*18>h&&Math.random()>.975)d[i]=0;d[i]+=.5}}
+size();addEventListener('resize',size);
+if(still){for(var k=0;k<80;k++)draw()}else{setInterval(draw,60)}
+var r=document.getElementById('role'),t=['AI Automation Engineer','Full-Stack Developer','n8n and Meta API Integrator','SEO, AEO and GEO Specialist'],i=0,j=0,del=false;
+function type(){var s=t[i];if(still){r.textContent=s;return}
+r.textContent=s.slice(0,j);
+if(!del&&j<s.length){j++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1500)}else if(j>0){j--;setTimeout(type,35)}else{del=false;i=(i+1)%t.length;setTimeout(type,300)}}
+type();
+})();
+</script>
+</body>
+</html>
